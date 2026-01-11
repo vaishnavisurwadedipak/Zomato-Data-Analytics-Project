@@ -1,7 +1,7 @@
-# 🍽️ Zomato Data Analytics Project (P968)
+# 🍽️ Zomato Data Analytics Project
 
 ## 📌 Project Overview
-The **Zomato Data Analytics Project** was completed during my internship as a **Data Analyst** at **Aivariant**. This **Project** focuses on analyzing restaurant data to uncover valuable insights for business decision-making.  
+The **Zomato Data Analytics Project** was completed during my **Data Analysis** Learning Phase. This **Project** focuses on analyzing restaurant data to uncover valuable insights for business decision-making.  
 This project was completed with **Excel, SQL, Tableau, and Power BI** for end-to-end analytics.  
 
 The goal of this project is to answer:
@@ -82,15 +82,8 @@ Zomato-Data-Analytics-Project/
 ✔️ Power BI dashboard (.pbix + screenshots)  
 ✔️ Final project presentation (PPT)  
 
----
-
-## 🏢 Internship Credit
-This project was completed during my **Data Analyst Internship at Aivariant** 
-
----
 
 ## 📬 Contact
-**Rutikesh Pawar**  
-🔗 [LinkedIn](http://www.linkedin.com/in/rutikeshpawar227)
+**Vaishnavi Surwade**  
 
----
+
